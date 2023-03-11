@@ -1,1 +1,5 @@
-Welcome to the GuarderiaFelinayCanina wiki!
+BIENVENIDOS A LA GUARDERIA FELINOS Y CANINOS
+JEIDER ALEJANDRO CANO VANEGAS 
+PAULA ANDREA HERNANDEZ GARCIA
+DANIEL FORERO
+![descarga](https://user-images.githubusercontent.com/125757951/224506746-cad663dc-719d-4545-a59f-15e2128adaf4.jpg)
