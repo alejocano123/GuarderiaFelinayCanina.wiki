@@ -1,6 +1,4 @@
 Welcome to the GuarderiaFelinayCanina wiki!
 <br>
 # jeider alejandro cano vanegas, paula andrea hernandez garcia,daniel forero
-![GUARDERIA](https://user-images.githubusercontent.com/125757951/224506349-f123d206-772c-4a34-b2a2-c9467cc71bbc.png)
-
-
+![GUARDERIA (1)](https://user-images.githubusercontent.com/125757951/227392880-1344533c-a466-4d77-9f17-6d33869c4574.png)
