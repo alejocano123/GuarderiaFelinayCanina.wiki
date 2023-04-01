@@ -1,3 +1,4 @@
 #modelo relacional 
 
-![DatabaseDiagram (4)](https://user-images.githubusercontent.com/125757951/229308658-f0807a87-79c8-4d38-b6e0-1d8b3953e3d9.png)
+
+![DatabaseDiagram (4)](https://user-images.githubusercontent.com/125757951/229309401-d6d8d0ee-f7d8-4faa-9d96-8663f17f0599.png)
