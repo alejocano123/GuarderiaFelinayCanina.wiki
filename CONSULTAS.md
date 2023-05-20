@@ -44,7 +44,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-| Consultar los gatos que están en el veterinario              | Se presentará la cantidad de gatos que estuvieron en el veterinario, donde me diga: <br> - Nombre del gato <br> - Nombre del cliente  <br> - Precio  <br> - Plan de afiliación <br> |
+| Consultar los Clientes que tengan gato              | Se presentará la cantidad de clientes que tengan gatos, donde me diga: <br> - Nombre del gato <br> - Nombre del cliente  <br> - Precio  <br> - Plan de afiliación <br> |
 
 # Consulta
 ![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/91ac19fe-bbff-46ce-bcfe-076f1cb24b7f)
