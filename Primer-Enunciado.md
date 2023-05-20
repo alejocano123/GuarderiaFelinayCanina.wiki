@@ -1,0 +1,24 @@
+|Titulo          |Descripción                        |
+|-------------------------|-------------------------------|
+|	Consultar los gatos que hay en la guardería, donde me diga:                   | Se presentará información acerca de cuantos gatos hay en nuestra guardería, posteriormente arrojara información acerca del gato <br> - Nombre del cliente <br> - Tipo de documento  <br> - Raza |
+
+#CONSULTA
+
+#Segunda Consulta
+
+|Titulo          |Descripción                        |
+|-------------------------|-------------------------------|
+|	Consultar el promedio de perros que se afiliaron al plan diamante                   | Se presentará el numero promedio de la cantidad de perros que tenemos afiliados en el plan diamante 
+
+#CONSULTA
+
+#Tercera Consulta
+
+|Titulo          |Descripción                        |
+|-------------------------|-------------------------------|
+|    Consultar la fecha de nacimiento de los gatos y perros que nacieron en el 2020 que diga;                | Se presentará información de los perros y gatos que nacieron en el año 2020 y posteriormente brindara información sobre la mascota  <br> - Nombre del gato o perro <br> - Fecha de nacimiento  <br> - Nombre del cliente <br> - El plan de Afiliación <br> |
+
+#CONSULTA
+
+#Cuarta Consulta
+
