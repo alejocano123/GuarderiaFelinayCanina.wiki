@@ -47,3 +47,9 @@
 # Consulta
 
 # Séptima Consulta 
+
+|Titulo          |Descripción                        |
+|-------------------------|-------------------------------|
+| Consultar los clientes que tengan perros              | Se presentará la cantidad de clientes que tengan perros, donde me diga: <br> - Nombre del Cliente <br> -  Apellido del Cliente   <br> - Nombre del Perro  <br> - Teléfono <br>  - Plan de afiliación <br> |
+
+# Consulta
