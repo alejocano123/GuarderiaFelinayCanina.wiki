@@ -16,9 +16,16 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|    Consultar la fecha de nacimiento de los gatos y perros que nacieron en el 2020 que diga;                | Se presentará información de los perros y gatos que nacieron en el año 2020 y posteriormente brindara información sobre la mascota  <br> - Nombre del gato o perro <br> - Fecha de nacimiento  <br> - Nombre del cliente <br> - El plan de Afiliación <br> |
+|    Consultar la fecha de nacimiento de los gatos y perros que nacieron en el 2020 que diga:                | Se presentará información de los perros y gatos que nacieron en el año 2020 y posteriormente brindara información sobre la mascota  <br> - Nombre del gato o perro <br> - Fecha de nacimiento  <br> - Nombre del cliente <br> - El plan de Afiliación <br> |
 
 #CONSULTA
 
 #Cuarta Consulta
 
+|Titulo          |Descripción                        |
+|-------------------------|-------------------------------|
+|   Consular las facturas que fueron pagadas en efectivo que diga:               | Se presentará la cantidad de facturas que fueron pagadas en metodo efectivo  <br> - Nombre del cliente <br> - Precio  <br> - Fecha  <br> - Nombre del perro o gato <br> |
+
+#CONSULTA
+
+#Quinta Consulta
