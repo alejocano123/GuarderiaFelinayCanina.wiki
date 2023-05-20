@@ -9,15 +9,8 @@
 
 # Resultado
 ![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/25f295b5-9637-42ea-aff9-8f3177e6cff8)
+
 # Segunda Consulta
-
-|Titulo          |Descripción                        |
-|-------------------------|-------------------------------|
-|	Consultar el promedio de perros que se afiliaron al plan diamante                   | Se presentará el numero promedio de la cantidad de perros que tenemos afiliados en el plan diamante 
-
-# Consulta
-# Resultado
-# Tercera Consulta
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
@@ -25,7 +18,7 @@
 
 # Consulta
 # Resultado
-# Cuarta Consulta
+# Tercera Consulta
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
@@ -38,7 +31,7 @@
 ![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/b6e93098-a4b3-441a-9dff-44ed6419dfb8)
 
 
-# Quinta Consulta
+# Cuarta Consulta
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
@@ -50,7 +43,7 @@
 # Resultado
 ![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/0f280955-2352-4d6a-8a23-2f032b2091d1)
 
-# Sexta Consulta 
+# Quinta Consulta 
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
