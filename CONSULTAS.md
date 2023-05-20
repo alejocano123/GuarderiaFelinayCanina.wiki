@@ -2,7 +2,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|	Consultar los gatos que hay en la guardería, donde me diga:                   | Se presentará información acerca de cuantos gatos hay en nuestra guardería, posteriormente arrojara información acerca del gato <br> - Nombre del cliente <br> - Tipo de documento  <br> - Raza |
+|	Consultar los gatos que hay en la guardería                   | Se presentará información acerca de cuantos gatos hay en nuestra guardería, posteriormente arrojara información acerca del gato, donde me diga: <br> - Nombre del cliente <br> - Tipo de documento  <br> - Raza |
 
 # Consulta
 
@@ -18,7 +18,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|    Consultar la fecha de nacimiento de los gatos y perros que nacieron en el 2020 que diga:                | Se presentará información de los perros y gatos que nacieron en el año 2020 y posteriormente brindara información sobre la mascota  <br> - Nombre del gato o perro <br> - Fecha de nacimiento  <br> - Nombre del cliente <br> - El plan de Afiliación <br> |
+|    Consultar la fecha de nacimiento de los gatos y perros que nacieron en el 2020                 | Se presentará información de los perros y gatos que nacieron en el año 2020 y posteriormente brindara información sobre la mascota, donde me diga:  <br> - Nombre del gato o perro <br> - Fecha de nacimiento  <br> - Nombre del cliente <br> - El plan de Afiliación <br> |
 
 # Consulta
 
@@ -26,7 +26,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|   Consular las facturas que fueron pagadas en efectivo que diga:               | Se presentará la cantidad de facturas que fueron pagadas en metodo efectivo  <br> - Nombre del cliente <br> - Precio  <br> - Fecha  <br> - Nombre del perro o gato <br> |
+|   Consular las facturas que fueron pagadas en efectivo               | Se presentará la cantidad de facturas que fueron pagadas en método efectivo donde me diga: <br> - Nombre del cliente <br> - Precio  <br> - Fecha  <br> - Nombre del perro o gato <br> |
 
 # Consulta
 
@@ -39,3 +39,11 @@
 # Consulta
 
 # Sexta Consulta
+
+|Titulo          |Descripción                        |
+|-------------------------|-------------------------------|
+| Consultar los gatos que están en el veterinario              | Se presentará la cantidad de gatos que estuvieron en el veterinario, donde me diga: <br> - Nombre del gato <br> - Nombre del cliente  <br> - Precio  <br> - Plan de afiliación <br> |
+
+# Consulta
+
+# Séptima Consulta 
