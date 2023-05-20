@@ -17,7 +17,11 @@
 |    Consultar la fecha de nacimiento de los gatos y perros que nacieron en el 2020                 | Se presentará información de los perros y gatos que nacieron en el año 2020 y posteriormente brindara información sobre la mascota, donde me diga:  <br> - Nombre del gato o perro <br> - Fecha de nacimiento  <br> - Nombre del cliente <br> - El plan de Afiliación <br> |
 
 # Consulta
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/a640dd0e-b4fe-4df7-b076-51e0bc182f1a)
+
 # Resultado
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/4f2859e2-96be-4e52-82d3-85d67bcd8b0d)
+
 # Tercera Consulta
 
 |Titulo          |Descripción                        |
