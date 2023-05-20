@@ -44,7 +44,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-| Consultar los Clientes que tengan gato              | Se presentará la cantidad de clientes que tengan gatos, donde me diga: <br> - Nombre del gato <br> - Nombre del cliente  <br> - Precio  <br> - Plan de afiliación <br> |
+| Consultar los Clientes que tengan gato              | Se presentará la cantidad de clientes que tengan gatos, donde me diga: <br> - Nombre del gato <br> - Nombre del cliente  <br> - Apellido del propietario  <br> - Raza <br> |
 
 # Consulta
 ![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/91ac19fe-bbff-46ce-bcfe-076f1cb24b7f)
@@ -56,7 +56,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-| Consultar los clientes que tengan perros              | Se presentará la cantidad de clientes que tengan perros, donde me diga: <br> - Nombre del Cliente <br> -  Apellido del Cliente   <br> - Nombre del Perro  <br> - Teléfono <br>  - Plan de afiliación <br> |
+| Consultar los clientes que tengan perros              | Se presentará la cantidad de clientes que tengan perros, donde me diga: <br> - Nombre del Cliente <br> -  Apellido del Cliente   <br> - Nombre del Perro  <br> - Teléfono <br> |
 
 # Consulta
 ![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/ffc7c7d6-342e-4788-b617-622bfb13e55d)
