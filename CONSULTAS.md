@@ -32,7 +32,11 @@
 |   Consular las facturas que fueron pagadas en efectivo               | Se presentará la cantidad de facturas que fueron pagadas en método efectivo donde me diga: <br> - Nombre del cliente <br> - Precio  <br> - Fecha  <br> - Nombre del perro o gato <br> |
 
 # Consulta
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/d55efe1a-6e48-486c-90c8-ffd165f8442c)
+
 # Resultado
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/b6e93098-a4b3-441a-9dff-44ed6419dfb8)
+
 # Quinta Consulta
 
 |Titulo          |Descripción                        |
