@@ -29,3 +29,11 @@
 #CONSULTA
 
 #Quinta Consulta
+
+|Titulo          |Descripción                        |
+|-------------------------|-------------------------------|
+|  Consultar la cantidad de perros raza Golden que hay en la guardería                | Se presentará el número de perros raza Golden que tenemos en la guardería    |
+
+#CONSULTA
+
+#Sexta Consulta
