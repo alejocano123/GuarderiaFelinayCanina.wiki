@@ -37,15 +37,8 @@
 # Resultado
 ![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/b6e93098-a4b3-441a-9dff-44ed6419dfb8)
 
+
 # Quinta Consulta
-
-|Titulo          |Descripción                        |
-|-------------------------|-------------------------------|
-|  Consultar la cantidad de perros raza Golden que hay en la guardería                | Se presentará el número de perros raza Golden que tenemos en la guardería    |
-
-# Consulta
-# Resultado
-# Sexta Consulta
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
@@ -57,7 +50,7 @@
 # Resultado
 ![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/0f280955-2352-4d6a-8a23-2f032b2091d1)
 
-# Séptima Consulta 
+# Sexta Consulta 
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
