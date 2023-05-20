@@ -6,7 +6,7 @@
 
 # Consulta
 
-#Segunda Consulta
+# Segunda Consulta
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
