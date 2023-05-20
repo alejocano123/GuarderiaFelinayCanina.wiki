@@ -5,10 +5,8 @@
 |	Consultar los gatos que hay en la guardería                   | Se presentará información acerca de cuantos gatos hay en nuestra guardería, posteriormente arrojara información acerca del gato, donde me diga: <br> - Nombre del cliente <br> - Tipo de documento  <br> - Raza |
 
 # Consulta
-![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/ffc7c7d6-342e-4788-b617-622bfb13e55d)
 
 # Resultado
-![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/7f909353-c572-412f-a0a7-77ffbe2763d3)
 
 # Segunda Consulta
 
@@ -57,4 +55,6 @@
 | Consultar los clientes que tengan perros              | Se presentará la cantidad de clientes que tengan perros, donde me diga: <br> - Nombre del Cliente <br> -  Apellido del Cliente   <br> - Nombre del Perro  <br> - Teléfono <br>  - Plan de afiliación <br> |
 
 # Consulta
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/ffc7c7d6-342e-4788-b617-622bfb13e55d)
 # Resultado
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/7f909353-c572-412f-a0a7-77ffbe2763d3)
