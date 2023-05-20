@@ -2,7 +2,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|	Consultar los gatos que hay en la guardería                   | Se presentará información acerca de cuantos gatos hay en nuestra guardería, posteriormente arrojara información acerca del gato, donde me diga: <br> - Nombre del cliente <br> - Raza <br>|
+|	Consultar los gatos que hay en la guardería                   | Se presentará información acerca de cuantos gatos hay en nuestra guardería, posteriormente arrojara información acerca del gato, donde me diga: <br> - Nombre del cliente <br> - Genero <br>|
 
 # Consulta
 ![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/938c2400-ac68-4a7f-bb0b-9d0c8ffc0e00)
@@ -14,7 +14,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|    Consultar la fecha de nacimiento de los gatos y perros que nacieron en el 2020                 | Se presentará información de los perros y gatos que nacieron en el año 2020 y posteriormente brindara información sobre la mascota, donde me diga:  <br> - Nombre del gato o perro <br> - Fecha de nacimiento  <br> - Nombre del cliente <br>  |
+|    Consultar la fecha de nacimiento de los gatos y perros que nacieron en el 2019                 | Se presentará información de los perros y gatos que nacieron en el año 2019 y posteriormente brindara información sobre la mascota, donde me diga:  <br> - Nombre del gato o perro <br> - Fecha de nacimiento  <br> - Nombre del cliente <br>  |
 
 # Consulta
 ![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/a640dd0e-b4fe-4df7-b076-51e0bc182f1a)
@@ -26,7 +26,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|   Consular las facturas que fueron pagadas en efectivo               | Se presentará la cantidad de facturas que fueron pagadas en método efectivo donde me diga: <br> - Nombre del cliente <br> - Precio  <br> - Fecha  <br> - Nombre del perro o gato <br> |
+|   Consular las facturas que fueron pagadas en efectivo               | Se presentará la cantidad de facturas que fueron pagadas en método efectivo donde me diga: <br> - Nombre del cliente <br> - Precio  <br> - Fecha  <br> - Fecha de la factura <br> - Nombre del perro o gato <br>  |
 
 # Consulta
 ![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/d55efe1a-6e48-486c-90c8-ffd165f8442c)
