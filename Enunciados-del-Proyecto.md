@@ -28,8 +28,7 @@
 |   Consular las facturas que fueron pagadas en efectivo               | Se presentará la cantidad de facturas que fueron pagadas en método efectivo donde me diga: <br> - Nombre del cliente <br> - Precio  <br> - Fecha  <br> - Fecha de la factura <br> - Nombre del perro o gato <br>  |
 
 # Consulta
-![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/b9d6cea7-f134-4790-b71e-e8275e36b1b6)
-
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/bc3f3260-a20e-41af-9616-9126b700ac74)
 # Resultado
 ![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/f897981b-795b-4abe-8c36-08b4c2c92629)
 
@@ -37,13 +36,13 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-| Consultar los Clientes que tengan gato              | Se presentará la cantidad de clientes que tengan gatos, donde me diga: <br> - Nombre del gato <br> - Nombre del cliente  <br> - Apellido del propietario  <br> - Raza <br> |
+| Consultar la cantidad de perros que se afiliaron al plan diamante    | Se presentará la cantidad de perrosque se afiliaron al plan, donde me diga: <br> - Nombre del perro <br> - Nombre del cliente  <br> - Fecha De Nacimiento del perro  <br> - Raza <br> |
 
 # Consulta
-![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/91ac19fe-bbff-46ce-bcfe-076f1cb24b7f)
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/3afe7ef8-417c-44d0-87c2-40e83f2b8df2)
 
 # Resultado
-![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/0f280955-2352-4d6a-8a23-2f032b2091d1)
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/a5f3fb6c-5dbe-4e88-8f9b-7b547a16add3)
 
 # Quinta Consulta 
 
