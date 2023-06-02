@@ -9,6 +9,7 @@
 
 # Resultado
 ![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/56671b7b-d76c-4131-844f-ff91b524d004)
+
 # Segunda Consulta
 
 |Titulo          |Descripción                        |
@@ -27,11 +28,10 @@
 |   Consular las facturas que fueron pagadas en efectivo               | Se presentará la cantidad de facturas que fueron pagadas en método efectivo donde me diga: <br> - Nombre del cliente <br> - Precio  <br> - Fecha  <br> - Fecha de la factura <br> - Nombre del perro o gato <br>  |
 
 # Consulta
-![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/d55efe1a-6e48-486c-90c8-ffd165f8442c)
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/b9d6cea7-f134-4790-b71e-e8275e36b1b6)
 
 # Resultado
-![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/b6e93098-a4b3-441a-9dff-44ed6419dfb8)
-
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/f897981b-795b-4abe-8c36-08b4c2c92629)
 
 # Cuarta Consulta
 
