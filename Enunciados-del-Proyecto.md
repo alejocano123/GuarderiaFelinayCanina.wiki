@@ -5,7 +5,7 @@
 |	Consultar los gatos que hay en la guardería                   | Se presentará información acerca de cuantos gatos hay en nuestra guardería, posteriormente arrojará información acerca del gato, donde me diga: <br> - Nombre del cliente <br> - Genero <br>|
 
 # Consulta
-![image](C:\Users\ASUS\OneDrive\Escritorio\primera consulta.png)
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/f1b0ed19-d25b-43aa-b161-3645a59d4e84)
 
 # Resultado
 ![image](C:\Users\ASUS\OneDrive\Escritorio\resultado primera consulta.png)
