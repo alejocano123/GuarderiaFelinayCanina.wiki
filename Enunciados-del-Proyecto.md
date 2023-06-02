@@ -2,13 +2,13 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|	Consultar los gatos que hay en la guardería                   | Se presentará información acerca de cuantos gatos hay en nuestra guardería, posteriormente arrojara información acerca del gato, donde me diga: <br> - Nombre del cliente <br> - Genero <br>|
+|	Consultar los gatos que hay en la guardería                   | Se presentará información acerca de cuantos gatos hay en nuestra guardería, posteriormente arrojará información acerca del gato, donde me diga: <br> - Nombre del cliente <br> - Genero <br>|
 
 # Consulta
-![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/938c2400-ac68-4a7f-bb0b-9d0c8ffc0e00)
+![image](C:\Users\ASUS\OneDrive\Escritorio\primera consulta.png)
 
 # Resultado
-![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/25f295b5-9637-42ea-aff9-8f3177e6cff8)
+![image](C:\Users\ASUS\OneDrive\Escritorio\resultado primera consulta.png)
 
 # Segunda Consulta
 
