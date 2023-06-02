@@ -36,7 +36,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-| Consultar la cantidad de perros que se afiliaron al plan diamante    | Se presentará la cantidad de perrosque se afiliaron al plan, donde me diga: <br> - Nombre del perro <br> - Nombre del cliente  <br> - Fecha De Nacimiento del perro  <br> - Raza <br> |
+| Consultar la cantidad de perros que se afiliaron al plan diamante    | Se presentará la cantidad de perros que se afiliaron al plan, donde me diga: <br> - Nombre del perro <br> - Nombre del cliente  <br> - Fecha De Nacimiento del perro  <br> 
 
 # Consulta
 ![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/3afe7ef8-417c-44d0-87c2-40e83f2b8df2)
@@ -48,9 +48,9 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-| Consultar los clientes que tengan perros              | Se presentará la cantidad de clientes que tengan perros, donde me diga: <br> - Nombre del Cliente <br> -  Apellido del Cliente   <br> - Nombre del Perro  <br> - Teléfono <br> |
+| Consultar la factura total de los perros que se afiliaron al plan gold     | Se presentará la factura total de los perros afiliados al plan, donde me diga: <br> - Nombre del Cliente <br> -  Nombre del perro   <br> - Factura total
 
 # Consulta
-![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/ffc7c7d6-342e-4788-b617-622bfb13e55d)
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/5796aa81-e20a-4ffb-ba94-ad3f049973b2)
 # Resultado
-![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/7f909353-c572-412f-a0a7-77ffbe2763d3)
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/a63fa4dc-95c8-4aa6-8fe4-ea05fe8c39d3)
