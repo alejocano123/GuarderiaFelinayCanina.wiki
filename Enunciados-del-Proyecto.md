@@ -16,10 +16,9 @@
 |    Consultar la fecha de nacimiento de los gatos y perros que nacieron en el 2019                 | Se presentará información de los perros y gatos que nacieron en el año 2019 y posteriormente brindara información sobre la mascota, donde me diga:  <br> - Nombre del gato o perro <br> - Fecha de nacimiento  <br> - Nombre del cliente <br>  |
 
 # Consulta
-![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/a640dd0e-b4fe-4df7-b076-51e0bc182f1a)
-
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/7e11e9d7-eee5-4d88-8e20-a4649507b371)
 # Resultado
-![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/4f2859e2-96be-4e52-82d3-85d67bcd8b0d)
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/1f6dabe0-2ce8-4c43-b417-233ce3775ac9)
 
 # Tercera Consulta
 
