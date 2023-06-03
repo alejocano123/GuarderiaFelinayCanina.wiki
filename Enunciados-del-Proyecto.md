@@ -25,7 +25,7 @@
 
 |Titulo          |Descripción                        |
 |-------------------------|-------------------------------|
-|   Consular las facturas que fueron pagadas en efectivo               | Se presentará la cantidad de facturas que fueron pagadas en método efectivo donde me diga: <br> - Nombre del cliente <br> - Precio  <br> - Fecha  <br> - Fecha de la factura <br> - Nombre del perro o gato <br>  |
+|   Consular las facturas que fueron pagadas en efectivo               | Se presentará la cantidad de facturas que fueron pagadas en método efectivo donde me diga: <br> - Nombre del cliente <br> - Precio <br> - Fecha de la factura <br> - Nombre del perro o gato <br>  |
 
 # Consulta
 ![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/bc3f3260-a20e-41af-9616-9126b700ac74)
@@ -51,6 +51,6 @@
 | Consultar la factura total de los perros que se afiliaron al plan gold     | Se presentará la factura total de los perros afiliados al plan, donde me diga: <br> - Nombre del Cliente <br> -  Nombre del perro   <br> - Factura total
 
 # Consulta
-![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/5796aa81-e20a-4ffb-ba94-ad3f049973b2)
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/3e0f4309-2502-435c-81da-c3b1ae2f655d)
 # Resultado
-![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/a63fa4dc-95c8-4aa6-8fe4-ea05fe8c39d3)
+![image](https://github.com/alejocano123/GuarderiaFelinayCanina/assets/125757951/5afb228e-3614-40ff-a34e-2926bf289994)
